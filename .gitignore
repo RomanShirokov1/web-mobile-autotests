@@ -1,0 +1,10 @@
+target/
+.idea/
+.vscode/
+*.iml
+*.log
+*.apk
+.local-tools/
+node_modules/
+.env
+.DS_Store
